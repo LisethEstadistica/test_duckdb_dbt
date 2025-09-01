@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: stg_stripe__payments
+    columns:
+      - name: status
+        tests:
+          - accepted values: # This is the problematic part
+              values: ['Completado', 'En Proceso', 'Pendiente', 'Cancelado', 'En Revisión']

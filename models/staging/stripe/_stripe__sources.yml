@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: stripe # Un nombre descriptivo para la fuente de jaffle_shop
+    schema: raw 
+
+    tables:
+      - name: payment # Tabla de pagos
